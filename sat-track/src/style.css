@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: white;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.add-section {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  padding: 25px;
+  background: #151c33;
+  border: 1px solid #2c3655;
+  border-radius: 12px;
+}
+
+.add-section h2 {
+  margin-top: 0;
+}
+
+.add-section input,
+.add-section select {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #2c3655;
+  background: #0b1020;
+  color: white;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#addSatellite {
+  background: #4c7dff;
+  color: white;
+  width: 100%;
+}
+
+#search {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 30px;
+  padding: 12px 15px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid #2c3655;
+  background: #151c33;
+  color: white;
+  font-size: 16px;
+}
+
+#search::placeholder {
+  color: #aaa;
+}
+
+#search:focus {
+  outline: none;
+  border-color: #6c8cff;
+}
+
+.satellite-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+  gap: 20px;
+}
+
+.satellite-card {
+  background: #151c33;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #2c3655;
+}
+
+.satellite-card h2 {
+  margin-top: 0;
+}
+
+.satellite-card p {
+  line-height: 1.6;
+}
+
+.delete-button {
+  background: #d9534f;
+  color: white;
+  margin-top: 10px;
+}
+
+.delete-button:hover {
+  opacity: 0.85;
+}
