@@ -1,2 +1,18 @@
 NodeJs/code/nodejs-app/.env
 NodeJs/code/simple-nodejs-app/node_modules
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+.env.*
+
+# Build output
+dist/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
