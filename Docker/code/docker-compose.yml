@@ -1,11 +1,10 @@
-# version: '3.7'
-# services:
-#   webserver:
-#     build: 
-#       context: .
-#       dockerfile: docker/Dockerfile
-#     container_name: webserver
-#     ports:
-#       - 9000:80
-#     volumes:
-#       - ./public:/usr/share/nginx/html
+services:
+  vite:
+    build: .
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true
