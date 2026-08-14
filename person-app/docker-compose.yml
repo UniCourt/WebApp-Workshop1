@@ -1,0 +1,6 @@
+services:
+  web:
+    build: .
+    container_name: person-web
+    ports:
+      - "9000:80"
