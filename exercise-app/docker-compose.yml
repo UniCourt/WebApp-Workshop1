@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  webserver:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: person-container
+
+    ports:
+      - "9000:80"
+
+    volumes:
+      - ./dist:/usr/share/nginx/html
+
+    restart: unless-stopped
